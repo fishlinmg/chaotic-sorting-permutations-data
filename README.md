@@ -1,5 +1,9 @@
 # Data and code: Predicting chaotic sorting permutations without exact state recovery
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089779.svg)](https://doi.org/10.5281/zenodo.25089779)
+
+Archived on Zenodo: version 1.0.1, https://doi.org/10.5281/zenodo.25089779 (all versions: https://doi.org/10.5281/zenodo.25089778).
+
 Preregistrations, amendments, experiment records and analysis scripts for the manuscript
 
 > Xiaoyu Li, Zhigao Li, Zhiyuan Li. *Predicting chaotic sorting permutations without exact state recovery: the role of
