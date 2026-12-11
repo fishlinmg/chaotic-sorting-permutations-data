@@ -13,7 +13,7 @@ authors:
     given-names: Zhiyuan
     affiliation: "College of Intelligent Science and Technology, Inner Mongolia University of Technology"
     email: lizhiyuan2064@126.com
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-11"
-license: [MIT, CC-BY-4.0]
+license: CC-BY-4.0
 keywords: [chaotic map, finite precision, ordinal patterns, sorting permutation, chaos-based image encryption, cryptanalysis]

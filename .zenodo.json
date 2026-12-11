@@ -1,0 +1,31 @@
+{
+  "title": "Data and code for: Predicting chaotic sorting permutations without exact state recovery: the role of finite-precision orbit merging",
+  "upload_type": "dataset",
+  "description": "<p>Preregistrations, amendments, experiment records and analysis scripts for the manuscript \"Predicting chaotic sorting permutations without exact state recovery: the role of finite-precision orbit merging\" (Xiaoyu Li, Zhigao Li, Zhiyuan Li), submitted to Communications in Nonlinear Science and Numerical Simulation. Contents: Experiments I-V and the post hoc coincidence analysis; see README.md for the mapping between folders and the sections, tables and figures of the paper.</p><p>Records, tables and documents: CC BY 4.0. Source code (*.py, *.js): MIT License (see LICENSE).</p>",
+  "creators": [
+    {
+      "name": "Li, Xiaoyu",
+      "affiliation": "College of Intelligent Science and Technology, Inner Mongolia University of Technology"
+    },
+    {
+      "name": "Li, Zhigao",
+      "affiliation": "Hohhot Public Security Bureau"
+    },
+    {
+      "name": "Li, Zhiyuan",
+      "affiliation": "College of Intelligent Science and Technology, Inner Mongolia University of Technology"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "chaotic map",
+    "finite precision",
+    "ordinal patterns",
+    "sorting permutation",
+    "chaos-based image encryption",
+    "cryptanalysis"
+  ],
+  "version": "1.0.1",
+  "language": "eng"
+}
