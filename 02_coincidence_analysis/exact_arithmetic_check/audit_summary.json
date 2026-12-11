@@ -1,0 +1,77 @@
+{
+  "method": "Read stored diagnostics; independently replay each of 1150 merge prefixes and evaluate ideal one-step formulas with exact rational arithmetic, using exact binary64 parameter values. Not a rerun of recovery or full 12000-sample truth regeneration.",
+  "counts": {
+    "samples": 12000,
+    "m3_vs_merge_mismatch": 0,
+    "prefix4_but_not_all8": 4,
+    "prefix8_but_not_all8": 0,
+    "prefix16_but_not_all8": 0,
+    "nonexact_prediction_success": 1150,
+    "max_failed_prefix": 6
+  },
+  "prefix4_counterexamples": [
+    {
+      "cell": "logistic_4.0_n16",
+      "i": 166,
+      "k_seg1": 5,
+      "merge_t": null
+    },
+    {
+      "cell": "logistic_4.0_n16",
+      "i": 323,
+      "k_seg1": 6,
+      "merge_t": null
+    },
+    {
+      "cell": "sawtooth3_none_n16",
+      "i": 398,
+      "k_seg1": 4,
+      "merge_t": null
+    },
+    {
+      "cell": "tent_0.4_n16",
+      "i": 436,
+      "k_seg1": 4,
+      "merge_t": null
+    }
+  ],
+  "merge_mechanisms": {
+    "same_branch_real_different": 1039,
+    "cross_branch_real_different": 111
+  },
+  "interval_counts": {
+    "rows": 500,
+    "reproduced": 500,
+    "m2_not_m1": 100,
+    "exact_subset": 19,
+    "outside_le4": 68,
+    "outside_le1000": 84
+  },
+  "diagnostic_input_sha256": {
+    "logistic_3.99_n128.jsonl": "10f8f3f716d04fb430bb0385e019d686010924f13ca75f64d4860e2aed001272",
+    "logistic_3.99_n16.jsonl": "8a9e9ca3ce79028958c73122d902cd2cc1c886fdf1da6726eaf34abda035e3de",
+    "logistic_3.99_n32.jsonl": "4c80c440ecede34819af21405fa4192fa0ecb9f5acb2152baa08f3a7d4c7f267",
+    "logistic_3.99_n48.jsonl": "b14a8b1c497096d5ffbf6770b83110dcd3e7799219e194423b76daa31291cd23",
+    "logistic_3.99_n64.jsonl": "0a972eb1b4efb654c2fe9b5a257ba2d527e5b1af49b85d4536def57642723601",
+    "logistic_3.99_n96.jsonl": "532171b5e826e96a48048def48b4f0a5495cc31a7c41018c842d7387e64aa90f",
+    "logistic_4.0_n128.jsonl": "51018724ea26a754966cb670a3fc78976fea6bdd47c8e74fbf4d0d551d7b73a0",
+    "logistic_4.0_n16.jsonl": "6a923888568cda3eabf33211a280f393accdb285d15930355ed7ae5b2557d702",
+    "logistic_4.0_n32.jsonl": "eea6472e012298000a84e4cbf1f685b7778a360d63cb571be7acde9ed97011dd",
+    "logistic_4.0_n48.jsonl": "1d472e613c68c9f47f9cd42ef4145e41ef0bbed36abe4ef5fc1155f330129cf7",
+    "logistic_4.0_n64.jsonl": "ccc6e2682b81b52f8e7449f8fd7b6e0ef78cbe049bb9d4c60e1fe589b983e19d",
+    "logistic_4.0_n96.jsonl": "f858c07f20186d5afb37b160b2d28a9f3c91e02a83874c1aebeb19dfa9d6d4f9",
+    "sawtooth3_none_n128.jsonl": "ec67b2f7ba4d1b31f0f034f5ba01bc21e1a6516211d2aa9634d5f330a9a94b2e",
+    "sawtooth3_none_n16.jsonl": "2556f5055ddb4cd92896b853f5997c7e3327681b420bf3571c51b61c78853eb2",
+    "sawtooth3_none_n32.jsonl": "68ddc2d81042b73d68d208236db2afac1d4a6c3b49f7803bd1fa82f31b90a852",
+    "sawtooth3_none_n48.jsonl": "9b29f162c91c6fed477f06568c525bee7903a4180d3990e27e19c04088536d5c",
+    "sawtooth3_none_n64.jsonl": "30f3f8e6c5eaad0fccdf7718eba76ae876bd7bef1f348c02159e1cfc2d99ce77",
+    "sawtooth3_none_n96.jsonl": "047e495099ca54d9d0be17ac2ae967d462d4682e11d6f454b61fce3cf11521cb",
+    "tent_0.4_n128.jsonl": "6c4c5ac308b61a507a33a2f030794ef1881962ac5bce5a86e14b0d96b38be943",
+    "tent_0.4_n16.jsonl": "9d4cb452ae79041d2d96227bf3e8e87896356b53225ea8dc603214301d6b8180",
+    "tent_0.4_n32.jsonl": "99e951ce27c59b409383f25b6678ae7ed7cbca7b0d02c8fb36777e19971ba725",
+    "tent_0.4_n48.jsonl": "8d000cd00a333d276ac9e6eef7f2ae8b897d1557383f6151954931387df8ec1a",
+    "tent_0.4_n64.jsonl": "2e8f5d287ee98104b896e3bccd165bac02ef742607b8b8083fe3ca4a9344e834",
+    "tent_0.4_n96.jsonl": "251d1eabf2cb72085560500be1aa8f69660ca88c7d2836a8c3e1e9010cb242d3"
+  },
+  "challenger_sha256": "aa65badebf8cb7f572d4850e14b7a43fd18e86fffc7ca8ebff36b1ece4c33cac"
+}

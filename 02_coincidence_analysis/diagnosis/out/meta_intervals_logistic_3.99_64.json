@@ -1,0 +1,18 @@
+{
+ "started": "2026-11-15T01:58:30",
+ "code": {
+  "challenger.py": "aa65badebf8cb7f572d4850e14b7a43fd18e86fffc7ca8ebff36b1ece4c33cac",
+  "recover.py": "7dc3790aed253e7e01e878df614a0a77512cd3872676b9e992a143ca59b06c52",
+  "score.py": "9e04c4c2cd239e422edffb1a1f82e10fcf6237e7ac2a6a49fd1fffd62959747a",
+  "run_w2.py": "d41101c813ce1317addcd1ed77ce96bc8dead89905a64d6b29e43fd8b23c8b8d",
+  "diag_wp3.py": "87fdaf966459728b8c345bebb9c10103da4476a4d30bcf17df7572f33424bf4d"
+ },
+ "segments": 8,
+ "note": "事后诊断；只读 WP3 正式记录，不改变预登记性质",
+ "intervals": [
+  "logistic",
+  "3.99",
+  "64"
+ ],
+ "seconds": 1493.4
+}

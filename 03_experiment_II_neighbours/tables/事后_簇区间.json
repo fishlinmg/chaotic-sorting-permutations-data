@@ -1,0 +1,6469 @@
+{
+ "note": "事后稳健性分析；不改变预登记判定",
+ "cells": [
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 97,
+   "trials": 400,
+   "ci": [
+    0.1925,
+    0.2925
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 97,
+   "trials": 400,
+   "ci": [
+    0.1925,
+    0.2925
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 97,
+   "trials": 400,
+   "ci": [
+    0.1925,
+    0.2925
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 90,
+   "trials": 400,
+   "ci": [
+    0.175,
+    0.2725
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 90,
+   "trials": 400,
+   "ci": [
+    0.175,
+    0.2725
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 90,
+   "trials": 400,
+   "ci": [
+    0.175,
+    0.2725
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 98,
+   "trials": 400,
+   "ci": [
+    0.19743750000000002,
+    0.2975
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 98,
+   "trials": 400,
+   "ci": [
+    0.19743750000000002,
+    0.2975
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 98,
+   "trials": 400,
+   "ci": [
+    0.19743750000000002,
+    0.2975
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 95,
+   "trials": 400,
+   "ci": [
+    0.19,
+    0.2875
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 95,
+   "trials": 400,
+   "ci": [
+    0.19,
+    0.2875
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 95,
+   "trials": 400,
+   "ci": [
+    0.19,
+    0.2875
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 29,
+   "trials": 400,
+   "ci": [
+    0.0425,
+    0.105
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 29,
+   "trials": 400,
+   "ci": [
+    0.0425,
+    0.105
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 29,
+   "trials": 400,
+   "ci": [
+    0.0425,
+    0.105
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 36,
+   "trials": 400,
+   "ci": [
+    0.06,
+    0.1275
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 36,
+   "trials": 400,
+   "ci": [
+    0.06,
+    0.1275
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 36,
+   "trials": 400,
+   "ci": [
+    0.06,
+    0.1275
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.055,
+    0.12256249999999966
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.055,
+    0.12256249999999966
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.055,
+    0.12256249999999966
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.055,
+    0.1225
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.055,
+    0.1225
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.055,
+    0.1225
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 6,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0275
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 6,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0275
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 6,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0275
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 7,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0325
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 7,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0325
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 7,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0325
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 7,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0325
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 7,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0325
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 7,
+   "trials": 400,
+   "ci": [
+    0.005,
+    0.0325
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 3,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0175
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 3,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0175
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 3,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0175
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 10,
+   "trials": 1600,
+   "ci": [
+    0.000625,
+    0.01375
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 10,
+   "trials": 1600,
+   "ci": [
+    0.000625,
+    0.01375
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 10,
+   "trials": 1600,
+   "ci": [
+    0.000625,
+    0.01375
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 34,
+   "trials": 1600,
+   "ci": [
+    0.005,
+    0.04125
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 34,
+   "trials": 1600,
+   "ci": [
+    0.005,
+    0.04125
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 34,
+   "trials": 1600,
+   "ci": [
+    0.005,
+    0.04125
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 60,
+   "trials": 1600,
+   "ci": [
+    0.0175,
+    0.06125
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 60,
+   "trials": 1600,
+   "ci": [
+    0.0175,
+    0.06125
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 60,
+   "trials": 1600,
+   "ci": [
+    0.0175,
+    0.06125
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 5,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.009375
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 5,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.009375
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 5,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.009375
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 196,
+   "trials": 1600,
+   "ci": [
+    0.08875,
+    0.16
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 196,
+   "trials": 1600,
+   "ci": [
+    0.08875,
+    0.16
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 196,
+   "trials": 1600,
+   "ci": [
+    0.08875,
+    0.16
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 27,
+   "trials": 1600,
+   "ci": [
+    0.006875,
+    0.02875
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 27,
+   "trials": 1600,
+   "ci": [
+    0.006875,
+    0.02875
+   ]
+  },
+  {
+   "map": 0,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 27,
+   "trials": 1600,
+   "ci": [
+    0.006875,
+    0.02875
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 78,
+   "trials": 399,
+   "ci": [
+    0.15288220551378445,
+    0.24
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 78,
+   "trials": 399,
+   "ci": [
+    0.15288220551378445,
+    0.24
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 78,
+   "trials": 399,
+   "ci": [
+    0.15288220551378445,
+    0.24
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 62,
+   "trials": 400,
+   "ci": [
+    0.115,
+    0.1975
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 62,
+   "trials": 400,
+   "ci": [
+    0.115,
+    0.1975
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 62,
+   "trials": 400,
+   "ci": [
+    0.115,
+    0.1975
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 64,
+   "trials": 400,
+   "ci": [
+    0.1225,
+    0.2
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 64,
+   "trials": 400,
+   "ci": [
+    0.1225,
+    0.2
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 64,
+   "trials": 400,
+   "ci": [
+    0.1225,
+    0.2
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 57,
+   "trials": 400,
+   "ci": [
+    0.105,
+    0.1825
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 57,
+   "trials": 400,
+   "ci": [
+    0.105,
+    0.1825
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 57,
+   "trials": 400,
+   "ci": [
+    0.105,
+    0.1825
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 18,
+   "trials": 399,
+   "ci": [
+    0.0225,
+    0.07017543859649122
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 18,
+   "trials": 399,
+   "ci": [
+    0.0225,
+    0.07017543859649122
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 18,
+   "trials": 399,
+   "ci": [
+    0.0225,
+    0.07017543859649122
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 15,
+   "trials": 400,
+   "ci": [
+    0.015,
+    0.06
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 15,
+   "trials": 400,
+   "ci": [
+    0.015,
+    0.06
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 15,
+   "trials": 400,
+   "ci": [
+    0.015,
+    0.06
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 17,
+   "trials": 400,
+   "ci": [
+    0.02,
+    0.065
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 17,
+   "trials": 400,
+   "ci": [
+    0.02,
+    0.065
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 17,
+   "trials": 400,
+   "ci": [
+    0.02,
+    0.065
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 13,
+   "trials": 400,
+   "ci": [
+    0.015,
+    0.0525
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 13,
+   "trials": 400,
+   "ci": [
+    0.015,
+    0.0525
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 13,
+   "trials": 400,
+   "ci": [
+    0.015,
+    0.0525
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 2,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.012531328320802004
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 2,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.012531328320802004
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 2,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.012531328320802004
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 1,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 1,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 1,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 3,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0175
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 3,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0175
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 3,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0175
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 1,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.007537688442211055
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 395,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 395,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 395,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 399,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 4,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.007537688442211055
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1596,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 9,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.014375
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 9,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.014375
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 9,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.014375
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 9,
+   "trials": 1600,
+   "ci": [
+    0.00125,
+    0.01125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 9,
+   "trials": 1600,
+   "ci": [
+    0.00125,
+    0.01125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 9,
+   "trials": 1600,
+   "ci": [
+    0.00125,
+    0.01125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 104,
+   "trials": 1600,
+   "ci": [
+    0.045,
+    0.088125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 104,
+   "trials": 1600,
+   "ci": [
+    0.045,
+    0.088125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 104,
+   "trials": 1600,
+   "ci": [
+    0.045,
+    0.088125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 5,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.008125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 5,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.008125
+   ]
+  },
+  {
+   "map": 1,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 5,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.008125
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 44,
+   "trials": 400,
+   "ci": [
+    0.0775,
+    0.145
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 44,
+   "trials": 400,
+   "ci": [
+    0.0775,
+    0.145
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 44,
+   "trials": 400,
+   "ci": [
+    0.0775,
+    0.145
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 41,
+   "trials": 400,
+   "ci": [
+    0.07,
+    0.13756249999999967
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 41,
+   "trials": 400,
+   "ci": [
+    0.07,
+    0.13756249999999967
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 41,
+   "trials": 400,
+   "ci": [
+    0.07,
+    0.13756249999999967
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 43,
+   "trials": 400,
+   "ci": [
+    0.075,
+    0.1425
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 43,
+   "trials": 400,
+   "ci": [
+    0.075,
+    0.1425
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 43,
+   "trials": 400,
+   "ci": [
+    0.075,
+    0.1425
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 43,
+   "trials": 400,
+   "ci": [
+    0.075,
+    0.145
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 43,
+   "trials": 400,
+   "ci": [
+    0.075,
+    0.145
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 43,
+   "trials": 400,
+   "ci": [
+    0.075,
+    0.145
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 4,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 4,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 4,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 15,
+   "trials": 1600,
+   "ci": [
+    0.00375,
+    0.016875
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 15,
+   "trials": 1600,
+   "ci": [
+    0.00375,
+    0.016875
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 15,
+   "trials": 1600,
+   "ci": [
+    0.00375,
+    0.016875
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.0625,
+    0.115
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.0625,
+    0.115
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.0625,
+    0.115
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.0625,
+    0.1125
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.0625,
+    0.1125
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 35,
+   "trials": 400,
+   "ci": [
+    0.0625,
+    0.1125
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 38,
+   "trials": 400,
+   "ci": [
+    0.0675,
+    0.1225
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 38,
+   "trials": 400,
+   "ci": [
+    0.0675,
+    0.1225
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 38,
+   "trials": 400,
+   "ci": [
+    0.0675,
+    0.1225
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 32,
+   "merged": 29,
+   "trials": 400,
+   "ci": [
+    0.05,
+    0.0975
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 64,
+   "merged": 29,
+   "trials": 400,
+   "ci": [
+    0.05,
+    0.0975
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 1,
+   "n": 128,
+   "merged": 29,
+   "trials": 400,
+   "ci": [
+    0.05,
+    0.0975
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 4,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 16,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 256,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 32,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 64,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "k",
+   "level": 4096,
+   "n": 128,
+   "merged": 0,
+   "trials": 400,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 20,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 4,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 4,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 4,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0075
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 30,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 41,
+   "trials": 1600,
+   "ci": [
+    0.014375,
+    0.039375
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 41,
+   "trials": 1600,
+   "ci": [
+    0.014375,
+    0.039375
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 41,
+   "trials": 1600,
+   "ci": [
+    0.014375,
+    0.039375
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 40,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 24,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 32,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 40,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 32,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 64,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "p": 53,
+   "control": "delta",
+   "level": 50,
+   "n": 128,
+   "merged": 0,
+   "trials": 1600,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "paired": [
+  {
+   "map": 0,
+   "k": 1,
+   "p": 32,
+   "minus": 24,
+   "diff": -0.017499999999999988,
+   "ci": [
+    -0.05999999999999997,
+    0.024999999999999994
+   ]
+  },
+  {
+   "map": 0,
+   "k": 1,
+   "p": 40,
+   "minus": 24,
+   "diff": 0.0025000000000000022,
+   "ci": [
+    -0.04000000000000001,
+    0.044999999999999984
+   ]
+  },
+  {
+   "map": 0,
+   "k": 1,
+   "p": 53,
+   "minus": 24,
+   "diff": -0.0050000000000000044,
+   "ci": [
+    -0.04249999999999998,
+    0.030000000000000027
+   ]
+  },
+  {
+   "map": 0,
+   "k": 4,
+   "p": 32,
+   "minus": 24,
+   "diff": 0.0175,
+   "ci": [
+    -0.0025000000000000022,
+    0.037500000000000006
+   ]
+  },
+  {
+   "map": 0,
+   "k": 4,
+   "p": 40,
+   "minus": 24,
+   "diff": 0.015,
+   "ci": [
+    -0.0050000000000000044,
+    0.035
+   ]
+  },
+  {
+   "map": 0,
+   "k": 4,
+   "p": 53,
+   "minus": 24,
+   "diff": 0.015,
+   "ci": [
+    -0.0024999999999999883,
+    0.0325
+   ]
+  },
+  {
+   "map": 1,
+   "k": 1,
+   "p": 32,
+   "minus": 24,
+   "diff": -0.04048872180451127,
+   "ci": [
+    -0.07807659774436089,
+    -0.0029448621553884724
+   ]
+  },
+  {
+   "map": 1,
+   "k": 1,
+   "p": 40,
+   "minus": 24,
+   "diff": -0.035488721804511264,
+   "ci": [
+    -0.07500000000000001,
+    0.0020427631578947424
+   ]
+  },
+  {
+   "map": 1,
+   "k": 1,
+   "p": 53,
+   "minus": 24,
+   "diff": -0.05298872180451128,
+   "ci": [
+    -0.09249999999999999,
+    -0.012932174185463649
+   ]
+  },
+  {
+   "map": 1,
+   "k": 4,
+   "p": 32,
+   "minus": 24,
+   "diff": -0.007612781954887217,
+   "ci": [
+    -0.027502349624060153,
+    0.009999999999999998
+   ]
+  },
+  {
+   "map": 1,
+   "k": 4,
+   "p": 40,
+   "minus": 24,
+   "diff": -0.0026127819548872125,
+   "ci": [
+    -0.020326633165829153,
+    0.014893634053727286
+   ]
+  },
+  {
+   "map": 1,
+   "k": 4,
+   "p": 53,
+   "minus": 24,
+   "diff": -0.012612781954887214,
+   "ci": [
+    -0.030194235588972426,
+    0.0045975593466147345
+   ]
+  },
+  {
+   "map": 2,
+   "k": 1,
+   "p": 32,
+   "minus": 24,
+   "diff": -0.007500000000000007,
+   "ci": [
+    -0.04000000000000001,
+    0.024999999999999994
+   ]
+  },
+  {
+   "map": 2,
+   "k": 1,
+   "p": 40,
+   "minus": 24,
+   "diff": -0.0025000000000000022,
+   "ci": [
+    -0.0325,
+    0.027499999999999997
+   ]
+  },
+  {
+   "map": 2,
+   "k": 1,
+   "p": 53,
+   "minus": 24,
+   "diff": -0.0025000000000000022,
+   "ci": [
+    -0.03749999999999999,
+    0.03249999999999999
+   ]
+  },
+  {
+   "map": 2,
+   "k": 4,
+   "p": 32,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "k": 4,
+   "p": 40,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 2,
+   "k": 4,
+   "p": 53,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "k": 1,
+   "p": 32,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    -0.03,
+    0.03
+   ]
+  },
+  {
+   "map": 3,
+   "k": 1,
+   "p": 40,
+   "minus": 24,
+   "diff": 0.007500000000000007,
+   "ci": [
+    -0.01999999999999999,
+    0.03499999999999999
+   ]
+  },
+  {
+   "map": 3,
+   "k": 1,
+   "p": 53,
+   "minus": 24,
+   "diff": -0.015,
+   "ci": [
+    -0.045,
+    0.015
+   ]
+  },
+  {
+   "map": 3,
+   "k": 4,
+   "p": 32,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "k": 4,
+   "p": 40,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "map": 3,
+   "k": 4,
+   "p": 53,
+   "minus": 24,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "delta_decomp": [
+  {
+   "map": 0,
+   "delta_exp": 20,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 10
+  },
+  {
+   "map": 0,
+   "delta_exp": 20,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 20,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 20,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 30,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1552,
+   "distinct": 48,
+   "merged": 34
+  },
+  {
+   "map": 0,
+   "delta_exp": 30,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 60
+  },
+  {
+   "map": 0,
+   "delta_exp": 30,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 30,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 40,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 40,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1592,
+   "distinct": 8,
+   "merged": 5
+  },
+  {
+   "map": 0,
+   "delta_exp": 40,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 196
+  },
+  {
+   "map": 0,
+   "delta_exp": 40,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 50,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 50,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 50,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 0,
+   "delta_exp": 50,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 27
+  },
+  {
+   "map": 1,
+   "delta_exp": 20,
+   "p": 24,
+   "trials": 1596,
+   "start_equal": 0,
+   "distinct": 1596,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 20,
+   "p": 32,
+   "trials": 1596,
+   "start_equal": 0,
+   "distinct": 1596,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 20,
+   "p": 40,
+   "trials": 1596,
+   "start_equal": 0,
+   "distinct": 1596,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 20,
+   "p": 53,
+   "trials": 1596,
+   "start_equal": 0,
+   "distinct": 1596,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 30,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1584,
+   "distinct": 16,
+   "merged": 9
+  },
+  {
+   "map": 1,
+   "delta_exp": 30,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 9
+  },
+  {
+   "map": 1,
+   "delta_exp": 30,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 30,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 40,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 40,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 40,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 104
+  },
+  {
+   "map": 1,
+   "delta_exp": 40,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 50,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 50,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 50,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 1,
+   "delta_exp": 50,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 5
+  },
+  {
+   "map": 2,
+   "delta_exp": 20,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 20,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 20,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 20,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 30,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1568,
+   "distinct": 32,
+   "merged": 4
+  },
+  {
+   "map": 2,
+   "delta_exp": 30,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 30,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 30,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 40,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 40,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 40,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 15
+  },
+  {
+   "map": 2,
+   "delta_exp": 40,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 50,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 50,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 50,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 2,
+   "delta_exp": 50,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 20,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 20,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 20,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 20,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 30,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1552,
+   "distinct": 48,
+   "merged": 4
+  },
+  {
+   "map": 3,
+   "delta_exp": 30,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 30,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 30,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 40,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 40,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1584,
+   "distinct": 16,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 40,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 41
+  },
+  {
+   "map": 3,
+   "delta_exp": 40,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 50,
+   "p": 24,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 50,
+   "p": 32,
+   "trials": 1600,
+   "start_equal": 1600,
+   "distinct": 0,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 50,
+   "p": 40,
+   "trials": 1600,
+   "start_equal": 1592,
+   "distinct": 8,
+   "merged": 0
+  },
+  {
+   "map": 3,
+   "delta_exp": 50,
+   "p": 53,
+   "trials": 1600,
+   "start_equal": 0,
+   "distinct": 1600,
+   "merged": 0
+  }
+ ],
+ "dedup": {
+  "trials_distinct_start": 96149,
+  "unique_pairs": 88391
+ }
+}

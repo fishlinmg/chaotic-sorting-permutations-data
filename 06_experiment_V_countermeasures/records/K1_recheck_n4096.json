@@ -1,0 +1,73 @@
+{
+ "kind": "header",
+ "experiment": "K1-recheck",
+ "config": {
+  "n": 4096,
+  "seed": 20261599,
+  "K": 10000,
+  "prefix": "WP5"
+ },
+ "config_hash": "ba6f784af53f1b7d",
+ "prereg_sha256": "3d62b148a7c7bd62fad3592e1bc4e102d4aab358f8f5a552f05b676cd5302a83",
+ "code": {
+  "wp5lib.py": "0348892350080d2a8cd38eec47a970ffcfdfb9eef8980794a6c1ec981fa2082b",
+  "run_g1.py": "5979040bc6c2e17cf077a2a2f0dbcc6157a85188321ef8469992ac5f1ddb10ea",
+  "k1_recheck.py": "57962221ac8a25bdf57edccc7f207de330f9c819e63813d11ba7f9710eb8f841"
+ },
+ "env": {
+  "host": "machine-B",
+  "cpu": "Intel(R) Core(TM) i7-6500U CPU @ 2.50GHz",
+  "python": "3.14.4",
+  "numpy": "2.5.4",
+  "cryptography": "50.0.2",
+  "loadavg": [
+   3.25244140625,
+   2.7978515625,
+   1.71435546875
+  ]
+ },
+ "started": "2026-11-13T21:49:02",
+ "result": {
+  "D1": {
+   "count": 111,
+   "N": 10000,
+   "fpr": 0.0111,
+   "wilson": [
+    0.00922610769453467,
+    0.013349365912312904
+   ],
+   "contains_0.01": true
+  },
+  "D2": {
+   "count": 108,
+   "N": 10000,
+   "fpr": 0.0108,
+   "wilson": [
+    0.008953722899766215,
+    0.013021981106103765
+   ],
+   "contains_0.01": true
+  },
+  "D3": {
+   "count": 117,
+   "N": 10000,
+   "fpr": 0.0117,
+   "wilson": [
+    0.00977199841537232,
+    0.014003014393430442
+   ],
+   "contains_0.01": true
+  },
+  "Dstar": {
+   "count": 108,
+   "N": 10000,
+   "fpr": 0.0108,
+   "wilson": [
+    0.008953722899766215,
+    0.013021981106103765
+   ],
+   "contains_0.01": true
+  }
+ },
+ "seconds": 15.3
+}

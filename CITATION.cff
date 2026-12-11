@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the dataset and the associated article."
+title: "Data and code for: Predicting chaotic sorting permutations without exact state recovery: the role of finite-precision orbit merging"
+type: dataset
+authors:
+  - family-names: Li
+    given-names: Xiaoyu
+    affiliation: "College of Intelligent Science and Technology, Inner Mongolia University of Technology"
+  - family-names: Li
+    given-names: Zhigao
+    affiliation: "Hohhot Public Security Bureau"
+  - family-names: Li
+    given-names: Zhiyuan
+    affiliation: "College of Intelligent Science and Technology, Inner Mongolia University of Technology"
+    email: lizhiyuan2064@126.com
+version: "1.0.0"
+date-released: "2026-12-11"
+license: [MIT, CC-BY-4.0]
+keywords: [chaotic map, finite precision, ordinal patterns, sorting permutation, chaos-based image encryption, cryptanalysis]
